@@ -1,5 +1,3 @@
-# x-api-gateway
-
 ## Purpose
 
 Build a high-performance API gateway
@@ -22,8 +20,6 @@ Multiple http servers are supported. default http Server is reactor-netty-http.
 
 为了支持多种服务器，需要对http的Request和Response进行抽象
 
-- interface HttpRequest.
-
 ```java
 interface HttpRequest {
     
@@ -41,7 +37,6 @@ interface HttpRequest {
 
 ```
 
-- interface HttpResponse.
 
 ```java
 interface HttpResponse {
